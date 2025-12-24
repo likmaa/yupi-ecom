@@ -1,0 +1,81 @@
+@import "theme/variables";
+@import "theme/style";
+@import "theme/menu";
+@import "theme/responsive";
+@import "theme/theme-dark";
+@import "theme/theme-rtl";
+
+:root {
+  --theme-color1: #51bebd;
+  --theme-color2: #5d4794;
+  --theme-color3: #a470ad;
+  --text-on-light: #333333;
+  --text-on-dark: #ffffff;
+}
+
+html[class="color-1"] {
+  --theme-color1: #51bebd;
+  --theme-color2: #5d4794;
+  --theme-color3: #a470ad;
+}
+
+html[class="color-2"] {
+  --theme-color1: #51bebd;
+  --theme-color2: #5d4794;
+  --theme-color3: #a470ad;
+}
+
+html[class="color-3"] {
+  --theme-color1: #51bebd;
+  --theme-color2: #5d4794;
+  --theme-color3: #a470ad;
+}
+
+html[class="color-4"] {
+  --theme-color1: #51bebd;
+  --theme-color2: #5d4794;
+  --theme-color3: #a470ad;
+}
+
+html[class="color-5"] {
+  --theme-color1: #51bebd;
+  --theme-color2: #5d4794;
+  --theme-color3: #a470ad;
+}
+
+html[class="color-6"] {
+  --theme-color1: #51bebd;
+  --theme-color2: #5d4794;
+  --theme-color3: #a470ad;
+}
+
+/* Text contrast fixes */
+.btn-primary, .btn-secondary, .btn-info {
+  color: var(--text-on-dark) !important;
+}
+
+.text-primary {
+  color: var(--theme-color1) !important;
+}
+
+.bg-primary {
+  background-color: var(--theme-color1) !important;
+  color: var(--text-on-dark) !important;
+}
+
+.bg-secondary {
+  background-color: var(--theme-color2) !important;
+  color: var(--text-on-dark) !important;
+}
+
+.bg-light, .bg-white {
+  color: var(--text-on-light) !important;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: var(--text-on-light) !important;
+}
+
+.card-header {
+  color: var(--text-on-light) !important;
+}

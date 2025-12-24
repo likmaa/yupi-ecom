@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Home",
+    "type": "sub"
+  },
+  {
+    "title": "Shop",
+    "type": "sub"
+  },
+  {
+    "title": "Product",
+    "type": "sub"
+  },
+  {
+    "title": "blog",
+    "type": "sub"
+  }
+]

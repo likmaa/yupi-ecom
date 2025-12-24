@@ -1,0 +1,59 @@
+{
+  "name": "bigdeal",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node server.js",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@apollo/client": "^3.12.11",
+    "@paypal/react-paypal-js": "^8.8.2",
+    "@types/react-slick": "^0.23.13",
+    "accept-language": "^3.0.20",
+    "axios": "^1.9.0",
+    "body-parser": "^2.2.0",
+    "bootstrap": "^5.3.3",
+    "cookies-next": "^5.1.0",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "graphql": "^16.12.0",
+    "helmet": "^8.1.0",
+    "https": "^1.0.0",
+    "i18next-browser-languagedetector": "^8.0.2",
+    "i18next-resources-to-backend": "^1.2.1",
+    "next": "^15.1.7",
+    "path": "^0.12.7",
+    "react": "^19.0.0",
+    "react-bootstrap": "^2.10.10",
+    "react-content-loader": "^7.0.2",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.54.2",
+    "react-i18next": "^15.4.0",
+    "react-masonry-css": "^1.0.16",
+    "react-photoswipe-gallery": "^3.0.2",
+    "react-slick": "^0.30.3",
+    "react-sticky-el": "^2.1.1",
+    "react-toastify": "^11.0.3",
+    "reactstrap": "^9.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.1.7",
+    "sass": "1.77.6",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "resolve-url-loader": "^5.0.0",
+    "css-select": "^4.1.0",
+    "react-popper": {
+      "react": "^19.0.0",
+      "react-dom": "^19.0.0"
+    }
+  }
+}
